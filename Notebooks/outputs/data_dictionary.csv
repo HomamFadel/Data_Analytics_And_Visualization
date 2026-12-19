@@ -1,0 +1,17 @@
+column,type,meaning,role_for_decision,missing_%,distinct
+cluster,Categorical (text),"Cluster name given by MOH, e.g. 'Kluster Uda'",Identifier,0.0,7364
+state,Categorical (code),State code 1-16 (see STATE_CODES); several codes joined by commas when a cluster spans states,Key: ranking by state,0.0,141
+district,Categorical (text),District where the cluster occurred; 'Pelbagai' means several,Drill-down,0.0,1764
+date_announced,Date (YYYY-MM-DD),Date MOH announced the cluster,Key: time filter,0.0,854
+date_last_onset,Date (YYYY-MM-DD),Onset date of the most recent case in the cluster,Timeliness check,0.0,858
+category,Categorical,"Setting: workplace, community, education, highRisk, religious, detentionCentre, import",Key: ranking by setting,0.0,7
+status,Categorical,active or ended,Context,0.0,2
+cases_new,Numeric (count),New cases in the cluster on the last update,Not useful (always 0),0.0,1
+cases_total,Numeric (count),Total cases in the cluster,"Key: median size, rate denominator",0.0,497
+cases_active,Numeric (count),Cases still active,Consistency check,0.0,14
+tests,Numeric (count),People tested for the cluster,Context,0.0,1188
+icu,Numeric (count),Cases currently in ICU,Context,0.0,2
+deaths,Numeric (count),Deaths from the cluster,"Key: deaths per 1,000 cases",0.0,22
+recovered,Numeric (count),Cases recovered,Consistency check,0.0,500
+summary_bm,Text,Free-text description in Malay,Context only,76.1,1753
+summary_en,Text,Free-text description in English,Context only,76.1,1751
