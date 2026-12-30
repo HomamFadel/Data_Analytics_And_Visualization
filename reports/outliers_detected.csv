@@ -1,0 +1,121 @@
+cluster,state,district,category,status,date_announced,date_last_onset,cases_total,deaths,cfr_pct,tests,reporting_lag_days,iqr_log_flag,iqr_direction,modz_cat_score,modz_cat_flag,both_methods,extreme_lag_30d
+Kluster Teratai,"5,10,11,14,16","Klang, Kuala Selangor, Petaling, Hulu Langat, Gombak, Hulu Selangor, Sepang, Kuala Langat, Kuala Selangor, Kepong, Sabak Bernam, Cheras, Titiwangsa, Putrajaya, Kuala Terengganu, Seremban",workplace,ended,2020-11-07,2021-03-19,7205,1,0.01,10426,-132,True,high,5.03,True,True,False
+Kluster Beringin,"2,7,8","Timur Laut, Barat Daya, Seberang Perai Selatan, Seberang Perai Tengah, Seberang Perai Utara, Kerian, Larut, Matang , Selama, Muallim, Kinta, Hilir Perak, Hulu Perak, Perak Tengah, Baling,  Kuala Muda, Kulim, Bandar Baharu, Kota Setar, Pendang, Yan, Sik, Kubang Pasu",workplace,ended,2020-11-27,2021-04-02,3593,0,0.0,20661,-126,True,high,4.353,True,True,False
+Kluster Sungai Putus,10,"Klang, Kuala Selangor, Petaling",workplace,ended,2020-12-11,2021-03-30,3443,1,0.03,4311,-109,True,high,4.312,True,True,False
+Kluster Tanjung Suria,"3,10","Sepang, Kuala Selangor, Hulu Selangor, Gombak, Kuala Langat, Petaling, Klang, Hulu Langat, Kota Bharu, Seremban",workplace,ended,2020-12-13,2021-04-14,3116,0,0.0,11935,-122,True,high,4.215,True,True,False
+Kluster Hentian,"5,8,10,14,16","Hulu Langat, Petaling, Sepang, Klang, Gombak, Kuala Langat, Cheras, Titiwangsa, Putrajaya, Seremban,  Port Dickson, Kuala Pilah, Batang Padang",workplace,ended,2020-10-19,2021-04-13,3019,0,0.0,13372,-176,True,high,4.184,True,True,False
+Kluster Tapak Bina Damanlela,"10,11,14","Kepong, Titiwangsa, Lembah Pantai, Gombak, Kuala Selangor, Petaling, Cheras, Hulu Langat, Hulu Selangor, Klang, Sepang, Kuala Langat , Kuala Nerus",workplace,ended,2020-11-07,2021-02-12,2785,0,0.0,4534,-97,True,high,4.105,True,True,False
+Kluster Pasai,13,"Sibu, Mukah, Miri, Sri Aman, Kanowit, Kapit, Simunjan, Dalat, Kuching, Bintulu, Julau, Sarikei, Selangau, Beluru, Betong, Belaga, Subis, Song, Lundu, Bukit Mabong, Sebauh",community,ended,2021-01-09,2021-03-15,2693,25,0.93,42100,-65,True,high,4.414,True,True,False
+Kluster Seruling,"4,5,8,10,16","Klang, Hulu Selangor, Petaling, Gombak, Kuala Langat, Sabak Bernam, Hulu Langat, Sepang, Kuala Selangor, Muallim, Melaka Tengah, Tampin , Putrajaya",workplace,ended,2020-12-08,2021-02-26,2675,1,0.04,3606,-80,True,high,4.066,True,True,False
+Kluster Tapak Bina Muda,"5,8,10,14,16","Kepong, Titiwangsa, Lembah Pantai, Petaling, Sepang, Cheras, Hulu Langat, Gombak, Klang, Kinta, Putrajaya , Seremban",workplace,ended,2020-12-04,2021-03-05,2323,0,0.0,5806,-91,True,high,3.929,True,True,False
+Kluster Industri Senawang,"4,5","Seremban, Kuala Pilah, Port Dickson, Rembau, Jelebu, Jempol, Tampin, Alor Gajah",workplace,ended,2021-05-21,2021-08-15,2178,15,0.69,9555,-86,True,high,3.866,True,True,False
+Kluster Bungey 2,13,"Betong, Pusa, Asajaya, Saratok",community,ended,2021-08-12,2021-10-10,2041,20,0.98,2215,-59,True,high,4.138,True,True,False
+Kluster Jalan Changkat Jong,8,"Hilir Perak, Perak Tengah, Batang Padang, Manjung, Kampar",workplace,ended,2021-02-18,2021-03-22,2023,0,0.0,2392,-32,True,high,3.794,True,True,False
+Kluster Keagamaan (Tabligh Sri Petaling),0,Pelbagai,religious,ended,2020-03-13,2020-03-11,2022,34,1.68,42023,2,True,high,3.625,True,True,False
+Kluster Industri Batu Berendam,"4,5","Melaka Tengah, Alor Gajah, Jasin, Tampin",workplace,ended,2021-05-22,2021-09-24,2006,22,1.1,18055,-125,True,high,3.786,True,True,False
+Kluster Jalan Ika,8,"Larut, Matang , Selama, Kuala Kangsar, Kinta, Kerian",workplace,ended,2021-05-26,2021-08-01,1953,0,0.0,4115,-67,True,high,3.76,True,True,False
+Kluster Bukit Pasir,"1,2","Muar, Tangkak , Sik",workplace,ended,2020-12-28,2021-02-03,1840,0,0.0,2424,-37,True,high,3.702,True,True,False
+Kluster Industri Sungai Gadut,5,"Seremban, Rembau, Tampin, Port Dickson",workplace,ended,2021-02-22,2021-03-22,1821,0,0.0,2288,-28,True,high,3.692,True,True,False
+Kluster Cergas,"3,5,10","Klang, Seremban, Rembau. Port Dickson, Jempol, Pasir Putih , Kuala Pilah",workplace,ended,2020-11-03,2021-01-14,1738,1,0.06,6048,-72,True,high,3.647,True,True,False
+Kluster Tapak Bina Damanlela 2,"10,14","Kepong, Kuala Selangor, Petaling, Lembah Pantai",workplace,ended,2021-07-06,2021-07-24,1645,2,0.12,2908,-18,True,high,3.593,True,True,False
+Kluster Jalan Tiga Salak Tinggi,"5,10","Sepang, Hulu Langat, Kuala Langat, Port Dickson, Seremban",workplace,ended,2021-06-10,2021-08-26,1555,2,0.13,1989,-77,True,high,3.538,True,True,False
+Kluster Long Urun,13,Belaga,community,ended,2021-08-20,2021-11-02,1276,3,0.24,5938,-74,True,high,3.671,True,True,False
+Kluster Benteng Ld,12,"Lahad Datu, Tawau, Sandakan, Kinabatangan , Tuaran",import,ended,2020-09-01,2020-11-15,1146,1,0.09,16592,-75,True,high,4.249,True,True,False
+Kluster Kampung Dusun Pak Senam,6,"Lipis , Kuantan",community,ended,2021-09-05,2021-10-19,1140,2,0.18,2225,-44,True,high,3.559,True,True,False
+Kluster Perigi,10,"Klang, Kuala Langat, Hulu Langat, Kuala Selangor, Hulu Selangor , Petaling",community,ended,2020-11-09,2021-02-22,1113,0,0.0,2477,-105,True,high,3.535,True,True,False
+Kluster Jalan Melang,"4,5","Kuala Pilah, Seremban, Jempol, Rembau, Tampin, Alor Gajah",highRisk,ended,2021-06-08,2021-08-14,611,12,1.96,1884,-67,True,high,4.36,True,True,False
+Kluster Penjara Jalan Harapan,"1,4,5,8,10,14,16","Gombak, Hulu Langat, Klang, Sabak Bernam, Petaling, Jasin, Alor Gajah, Melaka Tengah, Jelebu, Jempol, Seremban, Kuala Pilah, Larut, Matang , Selama, Kinta, Batang Padang, Kuala Kangsar, Muar, Cheras, Putrajaya",detentionCentre,ended,2020-11-21,2021-04-14,5129,1,0.02,8747,-144,True,high,3.022,False,False,False
+Kluster Tembok,"2,8","Kota Setar, Baling, Kuala Muda, Kubang Pasu, Padang Terap, Sik, Bandar Baharu, Kulim, Pendang, Larut Matang, Selama, Hilir Perak , Kinta",detentionCentre,ended,2020-12-26,2021-01-03,3169,6,0.19,12359,-8,True,high,2.664,False,False,False
+Kluster Penjara Kepayan,12,"Kota Kinabalu, Papar, Penampang, Sandakan , Putatan",detentionCentre,ended,2020-10-18,2021-02-22,1900,1,0.05,3667,-127,True,high,2.284,False,False,False
+Kluster Tembok Sungai Udang 2,4,"Melaka Tengah, Alor Gajah, Jasin",detentionCentre,ended,2021-06-20,2021-08-13,1505,0,0.0,2395,-54,True,high,2.111,False,False,False
+Kluster Industri Perai Lima,"2,7,8","Seberang Perai Tengah, Seberang Perai Selatan, Seberang Perai Utara, Timur Laut, Kerian, Larut, Matang Dan Selama, Baling, Bandar Baharu, Kota Setar, Kuala Muda, Kulim, Padang Terap, Pendang, Yan, Sik",workplace,ended,2021-07-06,2021-10-02,1440,18,1.25,5832,-88,True,high,3.464,False,False,False
+Kluster Industri Serkam,"1,4,5","Jasin,Tangkak, Rembau , Melaka Tengah",workplace,ended,2021-02-02,2021-02-21,1439,0,0.0,1901,-19,True,high,3.463,False,False,False
+Kluster Jalan Pelabuhan,8,"Manjung, Perak Tengah, Hilir Perak",workplace,ended,2021-02-20,2021-04-05,1362,1,0.07,2217,-44,True,high,3.41,False,False,False
+Kluster Industri Kelemak,"4,5","Tampin, Alor Gajah, Melaka Tengah, Jasin",workplace,ended,2021-05-21,2021-09-29,1350,6,0.44,2489,-131,True,high,3.401,False,False,False
+Kluster Jalan Seramik Chepor 11/1,8,"Kuala Kangsar, Kinta, Hulu Perak",workplace,ended,2021-07-09,2021-09-12,1316,7,0.53,2009,-65,True,high,3.376,False,False,False
+Kluster Pasar Kemunting,"6,11","Kuantan, Pekan, Bera, Dungun, Kemaman, Bentong",workplace,ended,2021-06-23,2021-08-07,1308,11,0.84,5722,-45,True,high,3.37,False,False,False
+Kluster Industri Persiaran Kemajuan 2,10,"Hulu Langat, Petaling, Sepang",workplace,ended,2022-02-28,2022-03-15,1225,0,0.0,3386,-15,True,high,3.307,False,False,False
+Kluster Kebun Baru,"5,10,14,16","Kuala Langat, Klang, Petaling, Putrajaya, Cheras, Seremban",workplace,ended,2020-12-24,2021-04-06,1116,0,0.0,1585,-103,True,high,3.216,False,False,False
+Kluster Kaya,"1,3,4,5,8,10,14,16","Seremban, Port Dickson, Kuala Pilah, Rembau, Lembah Pantai, Cheras, Titiwangsa, Kepong, Putrajaya, Melaka Tengah, Sepang, Klang Kuala Langat, Kuala Selangor, Petaling, Hulu Langat, Kluang, Kota Tinggi, Kota Bharu, Tanah Merah , Manjung",workplace,ended,2020-10-24,2020-12-23,1079,2,0.19,4797,-60,True,high,3.183,False,False,False
+Kluster Bakti,"4,5","Seremban , Melaka Tengah",detentionCentre,ended,2020-11-22,2020-12-27,1068,0,0.0,1848,-35,True,high,1.856,False,False,False
+Kluster Persiaran Perkilangan,"10,14,16","Petaling, Klang, Sepang, Kuala Selangor, Kepong, Lembah Pantai, Cheras, Titiwangsa, Putrajaya",workplace,ended,2021-01-27,2021-04-09,1044,0,0.0,2828,-72,True,high,3.151,False,False,False
+Kluster Tembok Kota Kinabalu,12,"Kota Kinabalu, Penampang, Papar",detentionCentre,ended,2021-06-27,2021-08-13,1030,0,0.0,2320,-47,True,high,1.829,False,False,False
+Kluster Ceram,"5,6,10","Seremban, Jelebu, Port Dickson, Sepang, Petaling , Rompin",workplace,ended,2020-12-06,2021-02-04,1027,0,0.0,3498,-60,True,high,3.135,False,False,False
+Kluster Jalan Perindustrian,1,Kulai,workplace,ended,2021-01-01,2021-02-07,989,0,0.0,2275,-37,True,high,3.098,False,False,False
+Kluster Tembok Choh,1,"Johor Bahru, Kota Tinggi, Kulai, Pontian, Mersing , Kluang",detentionCentre,ended,2020-12-30,2021-01-13,941,0,0.0,1151,-14,True,high,1.762,False,False,False
+Kluster Tembok Tapah,8,Batang Padang,detentionCentre,ended,2021-02-15,2021-04-21,927,0,0.0,3094,-65,True,high,1.751,False,False,False
+Kluster Jalan Sebelas,10,"Hulu Langat, Petaling",workplace,ended,2021-01-24,2021-03-31,908,0,0.0,1468,-66,True,high,3.015,False,False,False
+Kluster Dah Bukit,2,Langkawi,community,ended,2021-07-25,2021-09-06,887,9,1.01,1250,-43,True,high,3.309,False,False,False
+Kluster Industri Lorong Senawang Empat,5,"Seremban, Port Dickson",workplace,ended,2021-07-06,2021-07-30,886,0,0.0,1163,-24,True,high,2.992,False,False,False
+Kluster Jalan Pantai Permai,14,Lembah Pantai,community,ended,2021-05-31,2021-08-10,843,3,0.36,1282,-71,True,high,3.258,False,False,False
+Kluster Taman Industri Pelabuhan,8,"Manjung, Perak Tengah, Kinta",workplace,ended,2021-05-30,2021-07-25,841,2,0.24,5198,-56,True,high,2.941,False,False,False
+Kluster Jalan Usaha Tujuh,"4,5","Melaka Tengah, Alor Gajah, Jasin, Tampin, Jempol",workplace,ended,2021-05-24,2021-08-25,820,2,0.24,2574,-93,True,high,2.916,False,False,False
+Kluster Tapak Bina Lebuh,"5,10","Sepang , Rembau",workplace,ended,2020-12-18,2021-02-18,817,0,0.0,1008,-62,True,high,2.913,False,False,False
+Kluster Taman Bukit Angkasa,14,Lembah Pantai,community,ended,2021-06-24,2021-08-10,817,8,0.98,1307,-47,True,high,3.227,False,False,False
+Kluster Tembok Gajah,1,"Kluang, Pontian, Mersing , Kulai",detentionCentre,ended,2020-12-18,2021-01-16,813,0,0.0,2551,-29,True,high,1.654,False,False,False
+Kluster Tembok Mempaga,6,"Bentong, Temerloh, Jerantut, Lipis",detentionCentre,ended,2020-12-29,2021-04-15,813,4,0.49,3812,-107,True,high,1.654,False,False,False
+Kluster Penjara Sandakan,12,Sandakan,detentionCentre,ended,2020-11-04,2020-12-27,810,1,0.12,2104,-53,True,high,1.651,False,False,False
+Kluster Rumah Merah,12,Kota Kinabalu,detentionCentre,ended,2020-10-30,2020-12-12,791,2,0.25,1797,-43,True,high,1.633,False,False,False
+Kluster Ria-30,12,Tuaran,community,ended,2020-11-05,2021-01-08,783,0,0.0,6946,-64,True,high,3.185,False,False,False
+Kluster Penjara Seberang Perai,"7,9","Seberang Perai Selatan, Seberang Perai Utara , Arau",detentionCentre,ended,2020-10-13,2021-03-04,776,0,0.0,3266,-142,True,high,1.619,False,False,False
+Kluster Industri Tangga Batu,4,"Melaka Tengah, Alor Gajah",workplace,ended,2021-08-14,2021-09-06,773,2,0.26,866,-23,True,high,2.859,False,False,False
+Kluster Pts Tawau,12,Tawau,detentionCentre,ended,2020-11-02,2020-11-29,766,3,0.39,2613,-27,True,high,1.61,False,False,False
+Kluster Kasturi Sungai Besi,14,"Cheras, Titiwangsa",education,ended,2022-01-21,2022-03-14,760,0,0.0,1387,-52,True,high,3.4,False,False,False
+Kluster Desa Rejang,14,Titiwangsa,community,ended,2021-06-15,2021-08-01,755,15,1.99,2450,-47,True,high,3.149,False,False,False
+Kluster Km20 Jalan Betong,13,Betong,workplace,ended,2021-08-27,2021-09-24,750,0,0.0,968,-28,True,high,2.83,False,False,False
+Kluster Pantai Ria,14,Lembah Pantai,community,ended,2021-06-24,2021-08-10,720,6,0.83,1021,-47,True,high,3.102,False,False,False
+Kluster Tampoi Jaya,1,Johor Bahru,workplace,ended,2020-12-22,2021-01-18,719,0,0.0,1325,-27,True,high,2.789,False,False,False
+Kluster Batu Muda,14,Kepong,community,ended,2021-07-11,2021-08-17,703,3,0.43,929,-37,True,high,3.078,False,False,False
+Kluster Tapak Bina Tanjung 2,10,"Klang, Petaling, Kuala Langat",workplace,ended,2021-08-04,2021-09-13,702,0,0.0,1067,-40,True,high,2.765,False,False,False
+Kluster Kasap,1,Segamat,workplace,ended,2021-06-15,2021-06-26,700,0,0.0,1030,-11,True,high,2.763,False,False,False
+Kluster Tembok 2,2,"Kota Setar, Pendang, Padang Terap, Kuala Muda",detentionCentre,ended,2021-08-19,2021-09-21,696,3,0.43,770,-33,True,high,1.538,False,False,False
+Kluster Tapak Bina Jalan Stadium,"2,10,14","Titiwangsa, Lembah Pantai, Cheras, Kepong, Padang Terap, Sepang , Gombak",workplace,ended,2020-12-10,2021-02-21,690,0,0.0,1351,-73,True,high,2.749,False,False,False
+Kluster Batu Tujuh,"1,4","Batu Pahat, Johor Bahru, Kluang, Muar, Tangkak, Pontian , Jasin",religious,ended,2020-11-25,2021-01-01,688,3,0.44,6850,-37,True,high,2.593,False,False,False
+Kluster Seri Lanang,10,"Klang, Gombak, Kuala Selangor , Petaling",workplace,ended,2020-11-29,2021-01-02,682,0,0.0,1544,-34,True,high,2.737,False,False,False
+Kluster Tingkat Perusahaan Empat,"2,7,8","Seberang Perai Tengah, Seberang Perai Utara, Seberang Perai Selatan, Barat Daya, Timur Laut, Kulim, Baling, Kuala Muda, Kota Setar, Sik, Padang Terap, Bandar Baharu, Pendang, Larut, Matang Dan Selama, Kerian",workplace,ended,2021-06-15,2021-09-28,682,1,0.15,1086,-105,True,high,2.737,False,False,False
+Kluster Kampung Baru Air Panas,14,Titiwangsa,community,ended,2021-07-13,2021-08-16,670,6,0.9,1005,-34,True,high,3.03,False,False,False
+Kluster Tembok Taiping 2,8,"Larut, Matang Dan Selama",detentionCentre,ended,2021-06-18,2021-07-24,657,0,0.0,1245,-36,True,high,1.496,False,False,False
+Kluster Bakti 2,5,"Seremban, Rembau, Tampin",detentionCentre,ended,2021-07-16,2021-08-04,657,0,0.0,741,-19,True,high,1.496,False,False,False
+Kluster Industri Jalan Sepintas,10,"Petaling, Klang, Kuala Langat",workplace,ended,2021-07-30,2021-09-29,654,1,0.15,3859,-61,True,high,2.697,False,False,False
+Kluster Dti Bukit Jalil,"5,10,14","Cheras, Kepong , Port Dickson",detentionCentre,ended,2020-05-21,2020-08-11,653,0,0.0,1662,-82,True,high,1.491,False,False,False
+Kluster Mayang Pasir,"2,7,11","Timur Laut, Barat Daya, Seberang Perai Utara, Seperang Perai Tengah, Seberang Perai Selatan, Kulim, Kuala Muda, Baling, Bandar Baharu, Kerian, Besut",workplace,ended,2021-02-03,2021-03-10,645,0,0.0,1295,-35,True,high,2.683,False,False,False
+Kluster Jalan Faizal,1,"Pontian, Batu Pahat, Johor Bahru",workplace,ended,2021-01-28,2021-04-06,640,0,0.0,2488,-68,True,high,2.675,False,False,False
+Kluster Dah Perusahaan Lima Industri Kulim,2,"Baling, Kulim, Bandar Baharu, Kuala Muda, Sik",workplace,ended,2021-07-22,2021-09-16,640,15,2.34,749,-56,True,high,2.675,False,False,False
+Kluster Pedas 2,"4,5","Rembau, Port Dickson, Seremban, Tampin, Alor Gajah",workplace,ended,2021-06-07,2021-08-04,636,3,0.47,1078,-58,True,high,2.669,False,False,False
+Kluster Solok Perusahaan Satu,"2,7,8","Seberang Perai Tengah, Seberang Perai Selatan, Seberang Perai Utara, Timur Laut, Barat Daya,  Kulim, Kuala Muda, Larut, Matang Dan Selama, Kerian",workplace,ended,2021-06-16,2021-08-29,624,3,0.48,1172,-74,True,high,2.651,False,False,False
+Kluster Jalan Batu Dua,5,"Port Dickson, Seremban, Kuala Pilah",religious,ended,2021-05-18,2021-07-15,620,2,0.32,2129,-58,True,high,2.494,False,False,False
+Kluster Jalan Tembaga Kuning,8,"Larut, Matang Dan Selama, Kerian",workplace,ended,2021-06-03,2021-08-01,619,0,0.0,1860,-59,True,high,2.643,False,False,False
+Kluster Bintang,"2,10,14","Lembah Pantai, Cheras, Kepong, Titiwangsa, Petaling, Hulu Langat , Kuala Muda",workplace,ended,2020-11-23,2021-02-05,608,0,0.0,1235,-74,True,high,2.626,False,False,False
+Kluster Tembok Pengkalan Chepa 2,3,"Kota Bharu, Machang, Bachok",detentionCentre,ended,2021-07-15,2021-09-22,608,3,0.49,1178,-69,True,high,1.438,False,False,False
+Kluster Tapak Bina Persiaran Cybersouth,10,Sepang,workplace,ended,2021-03-19,2021-05-07,604,0,0.0,610,-49,True,high,2.619,False,False,False
+Kluster Jalan Padang Tembak,"3,11","Kota Bharu, Bachok, Tumpat, Machang, Pasir Puteh, Tanah Merah, Pasir Mas, Besut, Jeli",workplace,ended,2021-04-27,2021-06-21,603,0,0.0,1565,-55,True,high,2.618,False,False,False
+Kluster Industri Batu Berendam 2,4,"Alor Gajah, Jasin, Melaka Tengah",workplace,ended,2021-10-30,2022-02-08,601,0,0.0,1312,-101,True,high,2.614,False,False,False
+Kluster Batu Empat,1,"Batu Pahat, Segamat, Pontian, Kluang",workplace,ended,2021-02-28,2021-03-21,595,0,0.0,1564,-21,True,high,2.605,False,False,False
+Kluster Tapak Bina Residen,14,"Lembah Pantai, Cheras , Titiwangsa",workplace,ended,2020-12-22,2020-12-31,593,0,0.0,653,-9,True,high,2.601,False,False,False
+Kluster Muara Tabuan,13,"Kuching, Samarahan, Serian, Asajaya, Bau, Tebedu, Sri Aman",workplace,ended,2021-05-31,2021-07-01,591,0,0.0,4132,-31,True,high,2.598,False,False,False
+Kluster Usaha,"1,8,10,14","Klang, Petaling, Kuala Langat,  Lembah Pantai, Kepong, Kuala Selangor, Sepang, Segamat , Perak Tengah",workplace,ended,2020-11-01,2021-02-03,589,0,0.0,879,-94,True,high,2.595,False,False,False
+Kluster Parit Lanjut,1,Muar,workplace,ended,2021-01-27,2021-02-22,586,0,0.0,1483,-26,True,high,2.59,False,False,False
+Kluster Permata Satu 2,5,"Seremban, Port Dickson",workplace,ended,2021-06-24,2021-08-01,584,1,0.17,1050,-38,True,high,2.587,False,False,False
+Kluster Industri Teratai,10,"Klang, Petaling, Kuala Selangor, Hulu Langat",workplace,ended,2021-07-22,2021-10-16,582,0,0.0,1167,-86,True,high,2.583,False,False,False
+Kluster Pasar Baru,"10,16","Klang, Kuala Langat, Petaling , Putrajaya",workplace,ended,2020-11-05,2021-01-22,573,0,0.0,2088,-78,True,high,2.568,False,False,False
+Kluster Industri Jalan Usaha Dua,4,"Melaka Tengah, Alor Gajah, Jasin",workplace,ended,2021-06-23,2021-08-22,572,4,0.7,1805,-60,True,high,2.566,False,False,False
+Kluster Bagan Sabak,"8,10","Sabak Bernam, Hilir Perak",workplace,ended,2021-07-25,2021-09-04,572,1,0.17,752,-41,True,high,2.566,False,False,False
+Kluster Rantau Kenanga,"6,8","Maran, Bera, Temerloh, Jerantut, Kuantan, Bentong, Lipis, Hilir Perak",community,ended,2021-06-08,2021-07-27,568,37,6.51,4772,-49,True,high,2.866,False,False,False
+Kluster Persiaran Agas,"1,4","Tangkak, Muar, Segamat, Batu Pahat, Jasin, Melaka Tengah",workplace,ended,2021-07-09,2021-09-17,561,19,3.39,2527,-70,True,high,2.548,False,False,False
+Kluster Tembok Tapah 2,8,Batang Padang,detentionCentre,ended,2021-07-27,2021-09-24,561,3,0.53,1281,-59,True,high,1.378,False,False,False
+Kluster Tembok Pengkalan Chepa,3,"Kota Bharu, Jeli, Pasir Mas, Gua Musang, Kuala Krai, Machang, Tumpat, Bachok, Pasir Puteh",detentionCentre,ended,2021-02-03,2021-05-07,554,0,0.0,2914,-93,True,high,1.369,False,False,False
+Kluster Jalan Keretapi Lama Klang,10,"Klang, Kuala Selangor",workplace,ended,2021-06-07,2021-07-09,552,0,0.0,602,-32,True,high,2.532,False,False,False
+Kluster Dah Mahsuri,"2,8","Kubang Pasu, Yan, Kota Setar, Langkawi, Batang Padang",religious,ended,2021-05-14,2021-06-11,551,10,1.81,2293,-28,True,high,2.381,False,False,False
+Kluster Paya Luas,6,"Temerloh, Bera, Jerantut, Maran, Bentong, Raub",highRisk,ended,2021-07-20,2021-08-24,339,2,0.59,2037,-35,False,normal,3.559,True,False,False
+Kluster Jalan Ragum,10,"Klang , Petaling",workplace,ended,2021-02-02,2021-01-01,219,0,0.0,542,32,False,normal,1.635,False,False,True
+Subkluster Tabligh Sri Petaling - Kluster Pasar Borong Kl,"5,6,10,14","Kepong, Gombak, Petaling, Jempol, Seremban, Bentong, Bera , Raub",religious,ended,2020-05-04,2020-04-01,204,1,0.49,16267,33,False,normal,1.432,False,False,True
+Kluster Anak Air,4,"Jasin , Melaka Tengah",religious,ended,2021-01-06,2020-02-11,84,1,1.19,400,330,False,normal,0.588,False,False,True
+Subkluster Tabligh Sri Petaling - Kluster Di Kuching,13,"Kuching, Samarahan , Simunjan",religious,ended,2020-05-04,2020-03-18,41,2,4.88,1034,47,False,normal,-0.087,False,False,True
+Subkluster Tabligh Sri Petaling - Kluster Flat Pkns,14,Titiwangsa,religious,ended,2020-04-16,2020-03-16,37,1,2.7,979,31,False,normal,-0.183,False,False,True
+Kluster Seksyen 6 Bangi,10,Hulu Langat,community,ended,2020-04-21,2020-03-17,31,2,6.45,301,35,False,normal,0.0,False,False,True
+"Kluster Tabligh Makasar (Johor), Indonesia",1,Johor Bahru,import,ended,2020-04-16,2020-03-15,27,1,3.7,52,32,False,normal,0.854,False,False,True
+Kluster Sungai Purun,10,"Hulu Langat , Petaling",highRisk,ended,2021-02-01,2021-01-01,27,0,0.0,44,31,False,normal,0.155,False,False,True
+Kluster Kampung Baru,14,Titiwangsa,community,ended,2020-05-01,2020-03-15,24,1,4.17,5188,47,False,normal,-0.246,False,False,True
+Subkluster Tabligh Sri Petaling - Kluster Pekan,6,"Pekan, Kuantan, Temerloh , Maran",religious,ended,2020-04-17,2020-03-15,22,0,0.0,490,33,False,normal,-0.664,False,False,True
+Kluster Tapak Bina Presint Tujuh,16,Putrajaya,workplace,ended,2021-02-03,2021-01-02,16,0,0.0,138,32,False,normal,-0.857,False,False,True
+Subkluster Tabligh Sri Petaling - Kluster Pasar Harian Selayang,"10,14","Kepong, Cheras , Gombak",religious,ended,2020-04-28,2020-03-23,6,0,0.0,243,36,False,normal,-1.804,False,False,True
