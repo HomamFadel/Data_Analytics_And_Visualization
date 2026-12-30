@@ -1,0 +1,7 @@
+stage,dimension,checks_run,any_failing_rows,total_rows,failing_pct,pass_rate_pct
+before,Completeness,6,5612,7364,76.21,23.79
+before,Validity,7,534,7364,7.25,92.75
+before,Consistency,5,3878,7364,52.66,47.34
+before,Accuracy,6,5,7364,0.07,99.93
+before,Timeliness,2,1592,7364,21.62,78.38
+before,Uniqueness,4,4,7364,0.05,99.95

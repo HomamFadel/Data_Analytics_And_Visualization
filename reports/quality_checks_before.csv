@@ -1,0 +1,32 @@
+stage,dimension,check,failing_rows,total_rows,failing_pct,pass_rate_pct
+before,Completeness,summary_en missing or placeholder,5610,7364,76.18,23.82
+before,Completeness,summary_bm missing or placeholder,5610,7364,76.18,23.82
+before,Completeness,district is 'Pelbagai' (non-specific),6,7364,0.08,99.92
+before,Completeness,state blank or missing,2,7364,0.03,99.97
+before,Completeness,required text/date column blank,0,7364,0.0,100.0
+before,Completeness,numeric column missing/NaN,0,7364,0.0,100.0
+before,Informational,cases_new equals 0 (constant snapshot column),7364,7364,100.0,0.0
+before,Validity,state multi-value list (comma-separated),531,7364,7.21,92.79
+before,Validity,state code outside 1-16 (incl. '0'/blank),3,7364,0.04,99.96
+before,Validity,category outside allowed values,0,7364,0.0,100.0
+before,Validity,status outside allowed values,0,7364,0.0,100.0
+before,Validity,numeric column non-numeric,0,7364,0.0,100.0
+before,Validity,numeric column negative,0,7364,0.0,100.0
+before,Validity,date column invalid YYYY-MM-DD,0,7364,0.0,100.0
+before,Consistency,cases_total != active + recovered + deaths,289,7364,3.92,96.08
+before,Consistency,status 'ended' with cases_active > 0,20,7364,0.27,99.73
+before,Consistency,status 'active' with cases_active == 0,0,7364,0.0,100.0
+before,Consistency,district whitespace formatting,676,7364,9.18,90.82
+before,Consistency,district inconsistent casing/spacing,3369,7364,45.75,54.25
+before,Accuracy,recovered > cases_total,4,7364,0.05,99.95
+before,Accuracy,tests > 0 and tests < cases_total,1,7364,0.01,99.99
+before,Accuracy,deaths > cases_total,0,7364,0.0,100.0
+before,Accuracy,icu > cases_total,0,7364,0.0,100.0
+before,Accuracy,cases_active > cases_total,0,7364,0.0,100.0
+before,Accuracy,date outside valid range,0,7364,0.0,100.0
+before,Timeliness,date_announced after date_last_onset (lag > 0),1592,7364,21.62,78.38
+before,Timeliness,reporting lag > 30 days,12,7364,0.16,99.84
+before,Uniqueness,exact duplicate rows,0,7364,0.0,100.0
+before,Uniqueness,duplicate cluster names,0,7364,0.0,100.0
+before,Uniqueness,"duplicate (cluster, date_announced) key",0,7364,0.0,100.0
+before,Uniqueness,duplicate non-empty summary_bm,4,7364,0.05,99.95
