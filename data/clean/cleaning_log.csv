@@ -1,0 +1,16 @@
+step,rule,column,rows_affected,before,after
+clean_state,several states listed -> Multi-state,state,531,"1,5,10,14,16",Multi-state
+clean_state,state code 0 -> Multi-state,state,1,0,Multi-state
+clean_state,blank state filled from district,state,2,blank,state inferred from district
+clean_state,no valid state left -> Unknown,state,0,invalid or blank,Unknown
+clean_state,state codes -> state names,state,6830,1-16,state name
+clean_district,trim spaces and normalise spacing around commas,district,676,1764 distinct values,1591 distinct values
+flag_total_mismatch,cases_total differs from active + recovered + deaths (published total kept),total_mismatch,289,no flag,total_mismatch = True
+add_summary_flag,"summary columns kept, has_summary added",has_summary,5610,blank or Unknown summary,has_summary = False
+flag_reporting_lag,announced more than 30 days after last onset,lag_flag,12,no flag,lag_flag = True
+flag_status_conflict,status ended but cases_active above 0 (values kept),status_conflict,20,no flag,status_conflict = True
+flag_high_death_rate,at least 5 deaths and a death rate of 10% or more (values kept),high_death_rate,23,no flag,high_death_rate = True
+flag_outliers,Tukey IQR on log1p(cases_total),iqr_log_flag,107,no flag,iqr_log_flag = True
+flag_outliers,modified z-score within category above 3.5,modz_cat_flag,26,no flag,modz_cat_flag = True
+flag_outliers,flagged by both methods,both_methods,25,no flag,both_methods = True
+drop_placeholder_columns,columns with no usable information dropped from the cleaned file,"cases_new, icu",7364,27 columns,25 columns
